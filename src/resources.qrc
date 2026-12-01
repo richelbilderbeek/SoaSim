@@ -1,0 +1,13 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+  <qresource prefix="/">
+    <file>resources/bla_left.png</file>
+    <file>resources/bla_right.png</file>
+    <file>resources/no.png</file>
+    <file>resources/propose_safe.png</file>
+    <file>resources/propose_unsafe.png</file>
+    <file>resources/safe_sex.png</file>
+    <file>resources/unsafe_sex.png</file>
+    <file>resources/yes.png</file>
+  </qresource>
+</RCC>

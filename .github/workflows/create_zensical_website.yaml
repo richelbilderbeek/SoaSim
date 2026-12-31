@@ -11,7 +11,7 @@ name: Create Zensical website
 on:
   push:
     branches:
-      - master
+      - main
     paths:
       - .github/workflows/create_zensical_website.yaml
       - 'docs/**'
@@ -103,8 +103,8 @@ jobs:
           path: site
 
   deploy_zensical_website:
-    # Only deploy from the master branch, not from pull requests
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    # Only deploy from the main branch, not from pull requests
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: create_zensical_website
     environment:
       name: github-pages
